@@ -1,0 +1,25 @@
+{
+  "gauge": {
+    "stitches_per_10cm": 22,
+    "rows_per_10cm": 31
+  },
+  "repeat": {
+    "stitches": 6,
+    "rows": 4,
+    "edge_stitches": 2,
+    "border_rows": 4
+  },
+  "rounding": "nearest",
+  "sizes": [
+    {
+      "label": "Small",
+      "width_cm": 45,
+      "height_cm": 60
+    },
+    {
+      "label": "Medium",
+      "width_cm": 48,
+      "height_cm": 64
+    }
+  ]
+}

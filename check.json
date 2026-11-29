@@ -1,0 +1,29 @@
+{
+  "command": [
+    "node",
+    "app.mjs"
+  ],
+  "expected": {
+    "rounding": "nearest",
+    "sizes": [
+      {
+        "label": "Small",
+        "stitches": 98,
+        "rows": 188,
+        "width_cm": 44.55,
+        "height_cm": 60.65,
+        "width_difference_cm": -0.45,
+        "height_difference_cm": 0.65
+      },
+      {
+        "label": "Medium",
+        "stitches": 104,
+        "rows": 200,
+        "width_cm": 47.27,
+        "height_cm": 64.52,
+        "width_difference_cm": -0.73,
+        "height_difference_cm": 0.52
+      }
+    ]
+  }
+}
