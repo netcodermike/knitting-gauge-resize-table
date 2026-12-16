@@ -19,3 +19,7 @@ Measure stitches and rows on a washed and dried swatch and scale them to 10 cm. 
 ## Verify
 
 Run `python check.py` with Python 3.11 or newer after the build step when applicable. The check verifies the bundled scenario and confirms that an invalid input returns an error.
+
+## Additional JSON output
+
+Estimates the rectangular stitch count for each size in input order, including borders. Look for `stitchTotals` in the JSON report. Input files can include a UTF-8 byte order mark.

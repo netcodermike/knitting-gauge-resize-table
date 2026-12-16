@@ -52,12 +52,13 @@ function analyze(payload) {
       width_difference_cm: width.difference, height_difference_cm: height.difference,
     };
   });
-  return { rounding, sizes };
+  const stitchTotals = sizes.map(size => size.stitches * size.rows);
+  return { rounding, sizes, stitchTotals };
 }
 
 try {
   if (process.argv.length !== 3) throw new Error('Usage: node app.mjs input.json')
-  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8')))))
+  console.log(JSON.stringify(analyze(JSON.parse(readFileSync(process.argv[2], 'utf8').replace(/^\uFEFF/, '')))))
 } catch (error) {
   console.error(error.message)
   process.exitCode = 2
